@@ -33,4 +33,4 @@ In your XHTML file you would put something like the following:
 <cmf:content name="header" namespace="com.mysite.page1">Default Header</cmf:content>
 ```
 In the administration panel you would configure content for that namespace and name: 
-![Example](http://content-management-faces.googlecode.com/svn/wiki/images/contentTagExample.png)
+![Example](https://raw.githubusercontent.com/dmaidaniuk/content-management-faces/master/contentTagExample.png)
